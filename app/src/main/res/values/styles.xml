@@ -1,0 +1,7 @@
+<resources>
+    <style name="Tessera" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#111528</item>
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:colorAccent">#B8C6FF</item>
+    </style>
+</resources>
